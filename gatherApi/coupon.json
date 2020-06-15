@@ -1,0 +1,145 @@
+{
+  "success": true,
+  "code": 0,
+  "msg": "ok",
+  "data": {
+    "coupon_list": [{
+        "id": "unused",
+        "name": "未使用",
+        "list": [{
+            "_id": "5e38b2e126c3d1947a8dd57f",
+            "id_number": "13402",
+            "name": "拼手气红包",
+            "money": "2.3",
+            "discount": "0",
+            "pay_min": "59",
+            "description_new": "",
+            "description": "全场通用红包",
+            "expire_desc": function() {
+              let time = new Date()
+              time.setTime(time.getTime() + 24 * 60 * 60 * 1000)
+              let year = time.getFullYear()
+              let month = time.getMonth() + 1
+              let date = time.getDate()
+              if (month < 10) {
+                month = '0' + month
+              }
+              if (date < 10) {
+                date = '0' + date
+              }
+              return '有效期至 ' + year + '年' + month + '月' + date + '日'
+            }
+          },
+          {
+            "_id": "5e23f32726c3d11f4ea558d7",
+            "id_number": "12240",
+            "name": "天降8元红包",
+            "money": "8",
+            "discount": "0",
+            "pay_min": "39",
+            "description_new": "该优惠券可用于购买【蔬菜豆制品、新鲜水果、水产海鲜及肉禽蛋】分类下商品；<br/>此券使用仅限本手机号作为收货手机；",
+            "description": "限指定商品可用",
+            "expire_desc": function() {
+              let time = new Date()
+              time.setTime(time.getTime() + 48 * 60 * 60 * 1000)
+              let year = time.getFullYear()
+              let month = time.getMonth() + 1
+              let date = time.getDate()
+              if (month < 10) {
+                month = '0' + month
+              }
+              if (date < 10) {
+                date = '0' + date
+              }
+              return '有效期至 ' + year + '年' + month + '月' + date + '日'
+            }
+          }
+        ]
+      },
+      {
+        "id": "used",
+        "name": "已使用",
+        "list": [{
+          "_id": "5dbe9a1625e1f7513d96b218",
+          "id_number": "11376",
+          "name": "【限时】10元新人超大红包",
+          "money": "10",
+          "discount": "0",
+          "pay_min": "79",
+          "description_new": "此券使用仅限本手机号作为收货手机",
+          "description": "全品类券",
+          "expire_desc": function() {
+            let time = new Date()
+            let year = time.getFullYear()
+            let month = time.getMonth() + 1
+            let date = time.getDate()
+            if (month < 10) {
+              month = '0' + month
+            }
+            if (date < 10) {
+              date = '0' + date
+            }
+            return '有效期至 ' + year + '年' + month + '月' + date + '日'
+          }
+        }]
+      },
+      {
+        "id": "expired",
+        "name": "已过期",
+        "list": [{
+            "_id": "5dbe9a1625e1f7513d96b219",
+            "id_number": "11376",
+            "name": "【限时】10元新人超大红包",
+            "money": "10",
+            "discount": "0",
+            "pay_min": "79",
+            "description_new": "此券使用仅限本手机号作为收货手机",
+            "description": "乳品、酒饮和粮油品不可用",
+            "expire_desc": function() {
+              let time = new Date()
+              time.setTime(time.getTime() - 24 * 60 * 60 * 1000)
+              let year = time.getFullYear()
+              let month = time.getMonth() + 1
+              let date = time.getDate()
+              if (month < 10) {
+                month = '0' + month
+              }
+              if (date < 10) {
+                date = '0' + date
+              }
+              return '有效期至 ' + year + '年' + month + '月' + date + '日'
+            }
+          },
+          {
+            "_id": "5dbe9a1625e1f7513d96b221",
+            "id_number": "00969",
+            "name": "【限时】15元新人超大红包",
+            "money": "15",
+            "discount": "0",
+            "pay_min": "39",
+            "description_new": "此券使用仅限本手机号作为收货手机",
+            "description": "常温乳品、酒饮、米油不可用",
+            "expire_desc": function() {
+              let time = new Date()
+              time.setTime(time.getTime() - 48 * 60 * 60 * 1000)
+              let year = time.getFullYear()
+              let month = time.getMonth() + 1
+              let date = time.getDate()
+              if (month < 10) {
+                month = '0' + month
+              }
+              if (date < 10) {
+                date = '0' + date
+              }
+              return '有效期至 ' + year + '年' + month + '月' + date + '日'
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "server_time": function() {
+    let time = new Date()
+    return Number(time)
+  }
+}

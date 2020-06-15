@@ -1,0 +1,27 @@
+{
+	"message": "",
+	"success": true,
+	"data": {
+		"max_address_count": 10,
+		"invalid_address": [],
+		"valid_address": [{
+			"mobile": "13128921611",
+			"addr_detail": "\u4e5d\u5df7\u56db\u680b703",
+			"label": "\u5bb6",
+			"id": "5e50877cebec584b1c7fd938",
+			"station_id": "5d7234b826c3d161348b4570",
+			"gender": 1,
+			"is_default": true,
+			"location": {
+				"address": "\u9f99\u534e\u533a\u5f13\u6751\u516b\u5df74-1\u53f7\u9644\u8fd1",
+				"location": [114.027024, 22.660278],
+				"name": "\u4e09\u8054\u5f13\u6751",
+				"id": "B02F37VP38",
+				"typecode": "120302"
+			},
+			"user_name": "\u6770\u68ee"
+		}],
+		"can_add_address": true
+	},
+	"code": 0
+}

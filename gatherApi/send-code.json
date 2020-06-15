@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "message": 'success',
+  "data": {
+    "send_code": '@integer(000000, 999999)'
+  }
+}

@@ -1,0 +1,42 @@
+// 用户信息
+export const USER_INFO = 'USER_INFO'
+// 初始化用户信息
+export const INIT_USER_INFO = 'INIT_USER_INFO'
+// 修改用户昵称
+export const CHANGE_USER_NIKENAME = 'CHANGE_USER_NIKENAME'
+// 修改用户性别
+export const CHANGE_USER_SEX = 'CHANGE_USER_SEX'
+// 修改用户生日
+export const CHANGE_USER_BIRTHDAY = 'CHANGE_USER_BIRTHDAY'
+// 退出登录
+export const LOGIN_OUT = 'LOGIN_OUT'
+// 用户性别
+export const USER_SEX = 'USER_SEX'
+// 用户地址
+export const USER_ADDRESS = 'USER_ADDRESS'
+
+// 初始化收货地址
+export const INIT_SHIPPING_ADDRESS = 'INIT_SHIPPING_ADDRESS'
+// 添加收货地址
+export const ADD_SHIPPING_ADDRESS = 'ADD_SHIPPING_ADDRESS'
+// 修改收货地址
+export const EDIT_SHIPPING_ADDRESS = 'EDIT_SHIPPING_ADDRESS'
+// 删除收货地址
+export const DELETE_SHIPPING_ADDRESS = 'DELETE_SHIPPING_ADDRESS'
+// 默认收货地址
+export const DEFAULT_SHIPPING_ADDRESS = 'DEFAULT_SHIPPING_ADDRESS'
+// 收货地址下标
+export const CHOOSE_SHIPPING_ADDRESS_INDEX = 'CHOOSE_SHIPPING_ADDRESS_INDEX'
+// 收货地址信息
+export const CHOOSE_SHIPPING_ADDRESS_INFO = 'CHOOSE_SHIPPING_ADDRESS_INFO'
+
+// 优惠券
+export const USER_COUPON_LIST = 'USER_COUPON_LIST'
+// 初始化优惠券
+export const INIT_USER_COUPON_LIST = 'INIT_USER_COUPON_LIST'
+// 优惠券信息
+export const CHOOSE_COUPON_INFO = 'CHOOSE_COUPON_INFO'
+// 优惠券下标
+export const CHOOSE_COUPON_INDEX = 'CHOOSE_COUPON_INDEX'
+// 添加备注
+export const ADD_ORDER_REMARKS = 'ADD_ORDER_REMARKS'

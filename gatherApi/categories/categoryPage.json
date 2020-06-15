@@ -1,0 +1,93 @@
+{
+  "success": true,
+  "code": 0,
+  "msg": "ok",
+  "data": {
+    "cate": [
+      {
+        "id": "cate001",
+        "name": "安心蔬菜"
+      },
+      {
+        "id": "cate002",
+        "name": "肉禽蛋"
+      },
+      {
+        "id": "cate003",
+        "name": "海鲜水产"
+      },
+      {
+        "id": "cate004",
+        "name": "新鲜水果"
+      },
+      {
+        "id": "cate005",
+        "name": "乳品烘焙"
+      },
+      {
+        "id": "cate006",
+        "name": "米面粮油"
+      },
+      {
+        "id": "cate007",
+        "name": "方便速食"
+      },
+      {
+        "id": "cate008",
+        "name": "酒水饮料"
+      },
+      {
+        "id": "cate009",
+        "name": "火锅来了"
+      },
+      {
+        "id": "cate010",
+        "name": "休闲零食"
+      },
+      {
+        "id": "cate011",
+        "name": "@cword('零一二三四五六七八九十', 2, 4)"
+      },
+      {
+        "id": "cate012",
+        "name": "@cword('零一二三四五六七八九十', 2, 4)"
+      },
+      {
+        "id": "cate013",
+        "name": "@cword('零一二三四五六七八九十', 2, 4)"
+      },
+      {
+        "id": "cate014",
+        "name": "@cword('零一二三四五六七八九十', 2, 4)"
+      },
+      {
+        "id": "cate015",
+        "name": "@cword('零一二三四五六七八九十', 2, 4)"
+      },
+      {
+        "id": "cate016",
+        "name": "@cword('零一二三四五六七八九十', 2, 4)"
+      },
+      {
+        "id": "cate017",
+        "name": "@cword('零一二三四五六七八九十', 2, 4)"
+      },
+      {
+        "id": "cate018",
+        "name": "@cword('零一二三四五六七八九十', 2, 4)"
+      },
+      {
+        "id": "cate019",
+        "name": "@cword('零一二三四五六七八九十', 2, 4)"
+      },
+      {
+        "id": "cate020",
+        "name": "@cword('零一二三四五六七八九十', 2, 4)"
+      }
+    ]
+  },
+  "server_time": function() {
+    let time = new Date()
+    return Number(time)
+  }
+}

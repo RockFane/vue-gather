@@ -1,0 +1,56 @@
+{
+  "data": {
+    "point_num": 383,
+    "doing_order_num": 0,
+    "user_vip": {
+      "vip_description": "\u5f00\u901a\u7eff\u5361\u4f1a\u5458\uff0c\u9884\u8ba1\u53ef\u7701806\u5143/\u5e74",
+      "is_renew": 0,
+      "vip_status": 0,
+      "vip_url": "https://activity.m.ddxq.mobi/?v=1.30.0#/vip",
+      "vip_notice": "5\u6298\u5f00\u5361",
+      "vip_expire_time_description": "",
+      "vip_save_money_description": ""
+    },
+    "name_notice": "",
+    "coupon_num": 0,
+    "not_onion_tip": 0,
+    "doing_refund_num": 0,
+    "no_draw_coupon_money": "",
+    "im_config": {
+      "im_port": 9890,
+      "im_host": "im.v8.ddxq.mobi"
+    },
+    "no_comment_order_num": 3,
+    "user_sign": {
+      "sign_text": "\u8fde\u7b7e",
+      "is_today_sign": false,
+      "sign_series": 0
+    },
+    "no_pay_order_num": 0,
+    "user_info": {
+      "new_register": false,
+      "avatar": "https://thirdwx.qlogo.cn/mmopen/vi_32/jGgQ7iaRQVqLC23MxkicnBf6PcI06iaG8QukhdaWVNyRLOSMe0GOe5N25iaHqWX6WWU6uKficyPGicAia5xwwX282f4iaQ/132",
+      "bind_status": 1,
+      "im_uid": 15334034,
+      "introduction": "",
+      "name_status": 0,
+      "id": "5dbe9a162956c667a91d9cd4",
+      "mobile": "13128921611",
+      "invite_code_url": "https://maicai.api.ddxq.mobi/event/inviteInfo",
+      "birthday": "1987\u5e7401\u670801\u65e5",
+      "name": "\u53ee\u549a_8b0QLDKhkSPRs",
+      "name_in_check": "",
+      "show_invite_code": true,
+      "sex": 1,
+      "im_secret": "ac14f8e6ec662b32278c55900f909a5b68b21892"
+    },
+    "balance": {
+      "set_pay_password": 0,
+      "set_finger_pay_password": 0,
+      "balance": "0.00"
+    }
+  },
+  "success": true,
+  "message": "",
+  "code": 0
+}

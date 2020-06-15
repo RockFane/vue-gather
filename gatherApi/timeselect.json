@@ -1,0 +1,409 @@
+{
+  "success": true,
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "station_delay_text": null,
+    "default_select": true,
+    "time": [{
+        "date_str": function() {
+          let time = new Date()
+          let month = time.getMonth() + 1
+          let date = time.getDate()
+          if (month < 10) {
+            month = '0' + month
+          }
+          if (date < 10) {
+            date = '0' + date
+          }
+          return '今天' + month + '月' + date + '日'
+        },
+        "date_str_timestamp": 1582560000000,
+        "day": "today",
+        "times": [{
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "07:00",
+            "end_time": "07:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "07:30",
+            "end_time": "08:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "08:00",
+            "end_time": "08:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "08:30",
+            "end_time": "09:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "09:00",
+            "end_time": "09:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "09:30",
+            "end_time": "10:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "10:00",
+            "end_time": "10:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "10:30",
+            "end_time": "11:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "11:00",
+            "end_time": "11:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "11:30",
+            "end_time": "12:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "12:00",
+            "end_time": "12:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "12:30",
+            "end_time": "13:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "13:00",
+            "end_time": "13:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "13:30",
+            "end_time": "14:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "14:00",
+            "end_time": "14:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "14:30",
+            "end_time": "15:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "15:00",
+            "end_time": "15:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "15:30",
+            "end_time": "16:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "16:00",
+            "end_time": "16:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "16:30",
+            "end_time": "17:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "17:00",
+            "end_time": "17:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "17:30",
+            "end_time": "18:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "18:00",
+            "end_time": "18:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "18:30",
+            "end_time": "19:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "19:00",
+            "end_time": "19:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "19:30",
+            "end_time": "20:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "20:00",
+            "end_time": "20:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "20:30",
+            "end_time": "21:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "21:00",
+            "end_time": "21:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "21:30",
+            "end_time": "22:00"
+          }
+        ]
+      },
+      {
+        "date_str": function() {
+          let time = new Date()
+          time.setTime(time.getTime() + 24 * 60 * 60 * 1000)
+          let month = time.getMonth() + 1
+          let date = time.getDate()
+          if (month < 10) {
+            month = '0' + month
+          }
+          if (date < 10) {
+            date = '0' + date
+          }
+          return '明天' + month + '月' + date + '日'
+        },
+        "date_str_timestamp": 1582560000000,
+        "day": "tomorrow",
+        "times": [{
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "07:00",
+            "end_time": "07:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "07:30",
+            "end_time": "08:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "08:00",
+            "end_time": "08:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "08:30",
+            "end_time": "09:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "09:00",
+            "end_time": "09:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "09:30",
+            "end_time": "10:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "10:00",
+            "end_time": "10:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "10:30",
+            "end_time": "11:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "11:00",
+            "end_time": "11:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "11:30",
+            "end_time": "12:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "12:00",
+            "end_time": "12:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "12:30",
+            "end_time": "13:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "13:00",
+            "end_time": "13:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "13:30",
+            "end_time": "14:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "14:00",
+            "end_time": "14:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "14:30",
+            "end_time": "15:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "15:00",
+            "end_time": "15:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "15:30",
+            "end_time": "16:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "16:00",
+            "end_time": "16:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "16:30",
+            "end_time": "17:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "17:00",
+            "end_time": "17:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "17:30",
+            "end_time": "18:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "18:00",
+            "end_time": "18:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "18:30",
+            "end_time": "19:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "19:00",
+            "end_time": "19:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "19:30",
+            "end_time": "20:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "20:00",
+            "end_time": "20:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "20:30",
+            "end_time": "21:00"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "21:00",
+            "end_time": "21:30"
+          },
+          {
+            "fullFlag": false,
+            "textMsg": "",
+            "start_time": "21:30",
+            "end_time": "22:00"
+          }
+        ]
+      }
+    ]
+  },
+  "server_time": function() {
+    let time = new Date()
+    return Number(time)
+  }
+}
