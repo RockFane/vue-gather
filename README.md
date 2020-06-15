@@ -1,3 +1,4 @@
+```javascript
 ├── mock                       # 项目mock 模拟数据
 ├── public                     # 静态资源
 │   │── favicon.ico            # favicon图标
@@ -19,3 +20,4 @@
 ├── package.json               # package.json
 ├── babel.config.js            # babel 配置
 └── vue.config.js              # vue-cli 配置
+```
